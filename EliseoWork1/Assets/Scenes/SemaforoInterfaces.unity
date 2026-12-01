@@ -380,13 +380,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 330585543}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 99fe02fb85cf9774b9768ef4bba091a5, type: 3}
+  m_Script: {fileID: 11500000, guid: c13388a269fb17441ae6163cd9430726, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SemaforoEnum
-  estadoSemaforo: 0
-  LuzRoja: {fileID: 2066650849}
-  LuzVerde: {fileID: 2228295}
-  LuzAmarilla: {fileID: 1269760481}
+  m_EditorClassIdentifier: Assembly-CSharp::SemaforoStateMachine
+  luzRoja: {fileID: 2066650849}
+  luzAmarilla: {fileID: 1269760481}
+  luzVerde: {fileID: 2228295}
 --- !u!1 &363545387
 GameObject:
   m_ObjectHideFlags: 0
