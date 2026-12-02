@@ -11,7 +11,11 @@ public class Spawner : MonoBehaviour
 
     GameObject CrearPelota(Vector3 position)
     {
-        return Instantiate(prefab, position, Quaternion.identity);
+        GameObject pelotaTemp = Instantiate(prefab, position, Quaternion.identity);
+        LeanTween.scale(pelotaTemp, Vector3.zero, 0f);
+        LeanTween.scale(pelotaTemp, Vector3.one, 0.25f).setEaseInElastic();
+
+        return pelotaTemp;
     }
     void Update()
     {
